@@ -25,7 +25,7 @@ export function getAudioPageHtml(): string {
           <p class="audio-hero-intention">Cet audio a été créé pour ces heures-là.</p>
           <p class="audio-hero-description">Tu traverses une épreuve et tu as peu d’énergie pour continuer ? Ou tu l’as traversée, mais tu te sens encore épuisée ? Ma voix peut t’accompagner, partout où tu te trouves, au moment où tu en as besoin.</p>
           <div class="audio-meta"><span>14 minutes</span><span>MP3 à garder</span><span>19 €</span></div>
-          <a class="discover-button audio-button" href="#bande-annonce">Découvrir l’audio <span aria-hidden="true">↓</span></a>
+          ${purchaseAction()}
           <p class="audio-series">Le premier audio d’une série.<br>Chaque porte ouvre un passage vers toi.</p>
         </div>
         <div class="audio-hero-visual">${portrait('maria-jardin-1.webp', 'audio-hero-portrait')}<span class="audio-photo-caption">UNE VOIX. UN APPUI. UN RETOUR À TOI.</span></div>
